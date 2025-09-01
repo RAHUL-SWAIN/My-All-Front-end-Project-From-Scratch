@@ -1,0 +1,8 @@
+=> 1st need see this text otherwise any project not work.
+=> First all folder need to download one by one in desktop because at a time all folder push into GitHub
+
+=> If you try to download at a time this folder not work
+
+=> One by One Download and paste inside and setup the Setting then run it.
+
+=> It's multiple Like - Front-end also backend
